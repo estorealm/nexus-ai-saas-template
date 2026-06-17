@@ -52,7 +52,7 @@ module.exports = {
     "Designers building for tech clients",
   ],
   support: "estorealm@gmail.com",
-  demo: "https://nexus-ai-template.vercel.app",
+  demo: "https://nexus-ai-saas-template-orpin.vercel.app",
   seller: "Estorealm",
   sellerUrl: "https://estorealm.gumroad.com",
   license: {

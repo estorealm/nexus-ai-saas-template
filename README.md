@@ -11,7 +11,7 @@ A complete, production-ready, dark-mode AI SaaS website template built with Next
 Nexus is an 8-page premium template with glassmorphism design, animated SVG workflow diagrams, infinite marquee testimonial ticker, interactive pricing toggle, integration grid with 48 apps, full blog system, changelog, and enterprise-grade design.
 
 **Price:** $99 (Standard) / $149 (Extended)  
-**Demo:** https://nexus-ai-template.vercel.app  
+**Demo:** https://nexus-ai-saas-template-orpin.vercel.app  
 **Support:** estorealm@gmail.com
 
 ---
